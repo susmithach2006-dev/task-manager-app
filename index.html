@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Daily Task Manager</h1>
+        
+        <div class="progress-container">
+            <h3>Overall Progress:</h3>
+            <div id="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+            <span id="progress-text">0% Complete</span>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="task-input" placeholder="Add a new task...">
+            <button id="add-task-btn">Add Task</button>
+        </div>
+        <div class="filter-area">
+    <label for="filter-select">Show:</label>
+    <select id="filter-select">
+        <option value="all">All Tasks</option>
+        <option value="active">Active Tasks</option>
+        <option value="completed">Completed Tasks</option>
+    </select>
+</div>
+
+        <ul id="task-list" class="task-list">
+            </ul>
+            <button id="clear-completed-btn" class="secondary-btn">Clear Completed Tasks</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

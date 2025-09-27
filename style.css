@@ -1,0 +1,142 @@
+/* Custom Properties */
+:root {
+    --primary-color: #3f51b5; /* Indigo */
+    --secondary-color: #f44336; /* Red */
+    --bg-color: #f4f7f6;
+    --card-bg: #fff;
+    --completed-color: #4CAF50; /* Green */
+}
+
+body {
+    font-family: sans-serif;
+    background: var(--bg-color);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding-top: 50px;
+}
+
+.container {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 90%;
+}
+
+h1 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 30px;
+}
+
+/* Progress Bar Styles */
+.progress-container {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+#progress-bar-container {
+    height: 15px;
+    background: #e0e0e0;
+    border-radius: 8px;
+    margin: 10px 0;
+    overflow: hidden;
+}
+
+#progress-bar {
+    height: 100%;
+    width: 0%; /* JS will update this */
+    background: var(--completed-color);
+    transition: width 0.5s ease-in-out;
+}
+
+#progress-text {
+    font-weight: bold;
+    color: var(--completed-color);
+}
+
+/* Input Area Styles */
+.input-area {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#task-input {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+    font-size: 1em;
+    outline: none;
+}
+
+#add-task-btn {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background 0.3s;
+}
+
+#add-task-btn:hover {
+    background: #303f9f;
+}
+
+/* Task List Styles */
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 10px;
+    background: #f9f9f9;
+    border-left: 5px solid var(--primary-color);
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.task-item.completed {
+    border-left: 5px solid var(--completed-color);
+    background: #e8f5e9;
+    text-decoration: line-through;
+    color: #888;
+}
+
+.task-text {
+    flex-grow: 1;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.task-actions button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1em;
+    margin-left: 10px;
+    transition: color 0.2s;
+}
+
+.complete-btn {
+    color: var(--completed-color);
+}
+
+.delete-btn {
+    color: var(--secondary-color);
+}
+/* Add this to your existing .task-actions button styles in style.css */
+.edit-btn {
+    color: #FFC107; /* Yellow/Amber for Edit */
+}
